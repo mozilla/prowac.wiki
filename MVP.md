@@ -1,4 +1,19 @@
-# Measure Web Platform Feature Adoption
+# Pointer Pup
+
+## Overview
+
+Give us a dashboard to measure web platform feature adoption.
+
+### Prior Art
+
+- https://libscore.com/
+- https://trends.builtwith.com/
+- https://www.chromestatus.com/metrics/feature/popularity
+
+## Primary Goals
+
+- Measure adoption of progressive web apps technologies
+- Understand which tools and services are used with progressive web apps
 
 ## Input
 

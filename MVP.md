@@ -1,12 +1,21 @@
 # Measure Web Platform Feature Adoption
 
-## User Agent
+## Method
+
+1. Fetch index page
+2. Static analysis on JavaScript
+
+### Shortcomings
+
+- Deferred loading of additional JavaScript that is not in initial payload
+
+### User Agent
 
 * *Firefox*
 * *Fennec*
 * Fallback *Mobile Chrome*?
 
-## Scoring
+## Probes
 
 * Imports Push service providers (GoRoost, OneSignal, Mobify, etc)?
 * Enforces *HTTPS*?

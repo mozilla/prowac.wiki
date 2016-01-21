@@ -1,5 +1,9 @@
 # Measure Web Platform Feature Adoption
 
+## Input
+
+[Top one million websites ranked by Alexa](http://s3.amazonaws.com/alexa-static/top-1m.csv.zip) (based on the 1 month average Traffic Rank, updated daily)
+
 ## Method
 
 1. Fetch index page

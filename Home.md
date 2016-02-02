@@ -1,12 +1,21 @@
 # Prowac
 
-## Goal
+## Primary Goals
 
-The goal of Prowac is to collect and provide information about the adoption of various technologies identified in [WADI](https://github.com/mozilla/wadi) and that enable sites to be called Progressive Web Apps.
+The goal of Prowac is to collect and provide information about the adoption of various technologies identified in [WADI](https://github.com/mozilla/wadi) and that enable sites to be called Progressive Web Apps:
+
+- Measure adoption of progressive web apps technologies
+- Understand which tools and services are used with progressive web apps
 
 ## Description
 
 Prowac can be organized into three pieces: A data store that contains information about the web technologies in use by popular sites, a crawler that populates the data store, and a dashboard that displays the information from the data store.
+
+### Prior Art
+
+- https://libscore.com/
+- https://trends.builtwith.com/
+- https://www.chromestatus.com/metrics/feature/popularity
 
 ## Requirements - MVP requirements to be completed in Q1
 
@@ -89,6 +98,13 @@ TODO: Flow diagram (started @ https://www.draw.io/#G0BzDhuKIxRtxdNnR1RzVXbkxYQXc
     - Store data point in our data store for this URL
     - Remove URL from URL DB
 
+User agents we wish to test:
+
+- Desktop Firefox
+- Desktop Chrome
+- Fennec
+- Mobile Chrome
+
 Other options considered:
 
 - a python client
@@ -113,6 +129,7 @@ Analysis: 1M sites with 12 pieces of data. If each piece of data is 1KB that's a
 ### Crawler
 
 - Performance: If each site takes 1s to analyze, updating the whole 1M+ list will take 11+ days.
+- False negatives: Deferred loading of additional JavaScript that is not in initial payload
 
 ### Dashboard
 

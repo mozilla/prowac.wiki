@@ -153,12 +153,15 @@ Planning/coordination
 - Stabilize MVP requirements
 - File implementation issues
 - Complete Wikis/flow diagrams/etc.
+- Design discussions
 
 Crawler
-- Should more-or-less work by EOW
+- Design should be roughly complete
+- Possibly initial implementation
 
 Dashboard
-- Minimal initial dashboard, perhaps for `GET url-here`, return data point as raw JSON
+- We should know which technologies we want to use
+- Perhaps a minimal initial implementation, something like: for `GET url-here`, return data point as raw JSON
 
 Deployment
 
@@ -168,27 +171,32 @@ Planning/coordination
 - Verify progress against schedule, report/alter as necessary
 
 Crawler
-- Should be more-or-less complete by EOW
+- Implementation, refinement of design
 
 Dashboard
-- Should be somewhat usable by EOW
+- Initial implementation
 
 Deployment
 - Automated deployment to Heroku
 
 ### Feb 15-19
 
-- Crawler
-- Crawler tests
-- Dashboard
-- Deployment
+Planning/coordination
+- Verify progress against schedule, report/alter as necessary
+
+Crawler
+- Implementation
+
+Dashboard
+- Implementation
+
+Deployment
 
 ### Feb 22-26
 
-- Crawler
-- Crawler tests
-- Dashboard
-- Deployment
+Crawler
+Dashboard
+Deployment
 
 ### Feb 29-Mar 4 (Tim gone)
 

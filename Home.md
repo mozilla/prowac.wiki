@@ -152,16 +152,16 @@ Analysis: 1M sites with 12 pieces of data. If each piece of data is 1KB that's a
 Planning/coordination
 - Stabilize MVP requirements
 - File implementation issues
-- Complete Wikis/flow diagrams/etc.
+- Wikis/flow diagrams/etc.
 - Design discussions
 
 Crawler
-- Design should be roughly complete
-- Possibly initial implementation
+- Design roughly complete
+- Initial implementation
 
 Dashboard
-- We should know which technologies we want to use
-- Perhaps a minimal initial implementation, something like: for `GET url-here`, return data point as raw JSON
+- Design/mockups
+- Investigating technologies
 
 Deployment
 
@@ -174,10 +174,9 @@ Crawler
 - Implementation, refinement of design
 
 Dashboard
-- Initial implementation
 
 Deployment
-- Automated deployment to Heroku
+- Travis CI
 
 ### Feb 15-19
 
@@ -185,22 +184,43 @@ Planning/coordination
 - Verify progress against schedule, report/alter as necessary
 
 Crawler
-- Implementation
+- "Feature complete"
+- Fetch from Alexa
+- Fetch sites, pass sites to probes, store data in data store
 
 Dashboard
-- Implementation
 
 Deployment
 
 ### Feb 22-26
 
+Planning/coordination
+- Tim hand off project to Piotr & Harald
+
 Crawler
+- Implement probes
+
 Dashboard
+- Initial implementation
+
 Deployment
+- Once dashboard is ready, deploy to Heroku
 
 ### Feb 29-Mar 4 (Tim gone)
 
+- Add/refine tests
+- Refine crawler (urlJobPopulator, urlJobProcessor, probes)
+- Refine data store
+- Refine dashboard
+- Solidify Heroku deployment
+
 ### Mar 7-11 (Tim gone)
+
+- Add/refine tests
+- Refine crawler (urlJobPopulator, urlJobProcessor, probes)
+- Refine data store
+- Refine dashboard
+- Solidify Heroku deployment
 
 ### Mar 14-18 (Tim gone)
 
